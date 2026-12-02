@@ -25,7 +25,7 @@ cat myecho.c execve.c > combined.txt
 diff new_file combined.txt && echo "same" || echo "-> different order"
 
 echo "===== 5. echo > ====="
-echo "Nijat Bayramov" > new_file
+echo "Elgun Ibrahimli" > new_file
 cat new_file
 echo "Operating Systems Lab" > new_file
 cat new_file                # earlier text was replaced
@@ -33,7 +33,7 @@ cat new_file                # earlier text was replaced
 echo "===== 6. echo >> ====="
 echo "First line" > new_file
 echo "Second line" >> new_file
-echo "Nijat Bayramov" >> new_file
+echo "Elgun Ibrahimli" >> new_file
 echo "Another line" >> new_file
 echo "Another line" >> new_file
 cat new_file
