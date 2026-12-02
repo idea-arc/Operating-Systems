@@ -60,7 +60,7 @@ rm -r temp_dir
 ls
 
 echo "===== 9. echo ====="
-echo "Nijat Bayramov" > info.txt
+echo "Elgun Ibrahimli" > info.txt
 echo "Baku Higher Oil School" >> info.txt
 echo "Operating Systems" >> info.txt
 
